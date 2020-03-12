@@ -1,0 +1,3 @@
+# Welcome to the doe-mobile wiki!
+
+Doe is open source project initially created with the purpose of donations...
